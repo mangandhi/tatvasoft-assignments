@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #FAFAFA 0% 0% no-repeat padding-box;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 1200px;
+}
+
+.card {
+    display: flex;
+    padding: 40px;
+    gap: 40px;
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 520px;
+    height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle img {
+    width: 95%;
+    height: 95%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: transparent url('img/Ellipse 2.png') 0% 0% no-repeat padding-box;
+    box-shadow: 0px 4px 31px #0000000A;
+    border: 20px solid #FFFFFF;
+}
+
+.right {
+    flex: 1;
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.right h1 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.right h1 span {
+    color: #e63946;
+    font-weight: 700;
+}
+
+.login-text {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+form input:hover{
+    border: 4px solid lightblue;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c92f3b;
+}
+
+.row a {
+    color: #aaa;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.register {
+    margin-top: 25px;
+    color: #999;
+}
+
+.register a {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: 600;
+}
