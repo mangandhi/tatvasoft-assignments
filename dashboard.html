@@ -31,6 +31,7 @@
 
         .russ{ color: rgb(255, 166, 0);}
 
+        #headings{ font-weight: normal;}
         .no-bold{ font-weight: normal;}
         .paid{ color: green; background-color: rgb(202, 247, 202); border:none; border-radius: 5px;}
         .failed{ color: red; background-color: rgb(250, 206, 206); border:none; border-radius: 5px;}
@@ -127,10 +128,13 @@
                         </div>
                     </div>
 
-                    <div class="row">
+                    <div class="row g-5">
                         <div class="col-8">
-                            <p class="fw-bold mt-3">Sale</p>
-                            <img src="images/data-graph.png" alt="" width="900px"> 
+                            <div class="d-flex align-items-center justify-content-between">
+                                <p class="fw-bold mt-3">Sale</p>
+                                <pre class="mt-3">Weekly    Monthly     <span style="color: red;"><u>Yearly</u></span></pre>
+                            </div>
+                            <img src="images/data-graph.png" alt="" width="970px" height="350px"> 
                         </div>
 
                         <div class="col-4">
@@ -149,12 +153,12 @@
                     <table class="table">
                         <thead>
                             <tr>
-                                <th scope="col" class="text-muted">INVOICE</th>
-                                <th scope="col" class="text-muted">COMPANY NAME</th>
-                                <th scope="col" class="text-muted">EMAIL</th>
-                                <th scope="col" class="text-muted">DUE DATE</th>
-                                <th scope="col" class="text-muted">STATUS</th>
-                                <th scope="col" class="text-muted">AMOUNT</th>
+                                <th scope="col" class="text-muted" id="headings">INVOICE</th>
+                                <th scope="col" class="text-muted" id="headings">COMPANY NAME</th>
+                                <th scope="col" class="text-muted" id="headings">EMAIL</th>
+                                <th scope="col" class="text-muted" id="headings">DUE DATE</th>
+                                <th scope="col" class="text-muted" id="headings">STATUS</th>
+                                <th scope="col" class="text-muted" id="headings">AMOUNT</th>
                             </tr>
                         </thead>
                         <tbody>
