@@ -19,7 +19,7 @@
         #dA{ padding-left: 10px;} */
 
         #navbar{ height: 80px; display: flex; align-items: center; justify-content: space-between; padding: 0 30px; }
-        #nav-left{ display: flex; align-items: center; gap: 20px; }
+        #nav-left{ display: flex;  gap: 20px; }
         #cLogo{ height: 30px; width: auto;}
         #nav-search{ display: flex; align-items: center; gap: 8px; margin-left: 20px;}
         #nav-search img{ width: 18px; height: 18px;}
@@ -67,64 +67,27 @@
                 margin-left: 100px; 
             }
         }
-
+        
         @media (max-width: 768px){
-            #navbar{ flex-wrap: wrap; height: auto; padding: 10px 15px; gap: 10px; }
-
-            #nav-left{ width: 100%; flex-wrap: wrap; margin-left: 0;}
-
-            #nav-search{ width: 100%; margin-left: 0;}
-
-            #nav-search input{ width: 100%;}
-
-            #nav-right{ width: 100%; justify-content: flex-end;}
-
-            #nav-right p, #dA{ display: none;}
+            #navbar{ flex-wrap: wrap; height: auto; padding: 10px 14px; row-gap: 10px; }
+            #nav-left{ order: 1; flex-direction: column;}
+            #nav-right{ order: 2; margin-left: auto; gap: 10px; }
+            #nav-right, #nav-right p, #dA{ display: none;}
 
             .layout{ flex-direction: column; gap: 0;}
+            #sidebar{ display: none; }
 
-            #sidebar{ width: 100%; display: flex; overflow-x: auto; padding: 10px; gap: 15px;}
+            #mobileMenu{ position: absolute; left: 0; right: 0; top: 64px; }
+            #mobileMenu .mobile-item{ padding: 10px 12px; border-radius: 6px; color: #333; font-weight: 500; }
+            #mobileMenu .mobile-item:hover{ background: lightgrey ; cursor: pointer; }
+            #mobileMenu .nav-right-mobile{ display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #eee; }
+            #mobileMenu .nav-right-mobile img{ width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+            #mobileMenu .nav-right-mobile .user-name{ font-weight: 600; color: #333; }
+            #mobileMenu .nav-right-mobile .icons{ display:flex; gap:8px; align-items:center; margin-left:auto; }
+            #mobileMenu .nav-right-mobile .icons img{ width:22px; height:22px; }
 
-            #sidebar div{ white-space: nowrap; padding: 8px 12px; }
-
-            .analysis{ padding: 20px; }
-
-            .row > .col{ flex: 0 0 100%; max-width: 100%; margin-bottom: 10px; }
-
-            .tabs{ overflow-x: auto; gap: 15px;}
+            .analysis{ padding: 15px; }
         }
-
-    @media (max-width: 768px){
-    #navbar{ flex-wrap: wrap; height: auto; padding: 10px 14px; row-gap: 10px; }
-
-    #nav-left{ order: 1;}
-
-    #nav-right{ order: 2; margin-left: auto; gap: 10px; }
-
-    #nav-center{ order: 3; width: 100%; margin-left: 0;}
-
-    #nav-center input{ width: 100%;}
-
-    #nav-right p, #dA{ display: none;}
-
-    .layout{ flex-direction: column; gap: 0;}
-
-    #sidebar{ display: none; }
-
-    #nav-right{ display: none; }
-
-    #mobileMenu{ position: absolute; left: 0; right: 0; top: 64px; z-index: 1050; }
-    #mobileMenu .mobile-item{ padding: 10px 12px; border-radius: 6px; color: #333; font-weight: 500; }
-    #mobileMenu .mobile-item:hover{ background: #f3f3f3; cursor: pointer; }
-
-    #mobileMenu .nav-right-mobile{ display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #eee; }
-    #mobileMenu .nav-right-mobile img{ width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
-    #mobileMenu .nav-right-mobile .user-name{ font-weight: 600; color: #333; }
-    #mobileMenu .nav-right-mobile .icons{ display:flex; gap:8px; align-items:center; margin-left:auto; }
-    #mobileMenu .nav-right-mobile .icons img{ width:22px; height:22px; }
-
-    .analysis{ padding: 15px; }
-    }
 
     </style> 
 </head>
@@ -132,8 +95,10 @@
     <div id="main-container">
         <nav id="navbar">
             <div id="nav-left">
-                <img src="images/menu-bar.svg" alt="mobile-header-logo" id="menuToggle" style="cursor: pointer;" aria-controls="mobileMenu" aria-expanded="false">
-                <img src="images/logo.svg" id="cLogo" alt="Company Logo">
+                <div>
+                    <img src="images/menu-bar.svg" alt="mobile-header-logo" id="menuToggle" style="cursor: pointer;" aria-controls="mobileMenu" aria-expanded="false">
+                    <img src="images/logo.svg" id="cLogo" alt="Company Logo">
+                </div>
 
                 <div id="nav-search">
                     <img src="images/search-icon.svg" alt="search">
@@ -157,10 +122,9 @@
             </div>
         </nav>
 
-        <!-- Mobile menu (hidden by default, shown when menu button clicked) -->
+        <!-- Used when width < 768px -->
         <div id="mobileMenu" aria-hidden="true" style="display: none;">
             <div style="padding:0; background:#fff; box-shadow: 0 6px 18px rgba(0,0,0,0.06);">
-                <!-- Right-nav content (notification, profile, name) replicated for mobile -->
                 <div class="nav-right-mobile">
                     <img src="images/profile.png" alt="profile">
                     <div class="user-name">John Doe</div>
