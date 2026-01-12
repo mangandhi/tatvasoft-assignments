@@ -68,14 +68,8 @@
         }
 
         @media (max-width: 768px) {
-            .card {
-                flex-direction: column; 
-                align-items: center; 
-            }
-            .circle {
-                margin-top: 0;
-                width: 280px; 
-                height: 280px; 
+            .left{
+                display: none;
             }
             .right {
                 width: 100%;       
@@ -123,14 +117,22 @@
             <p class="login-text">Login into your account</p>
 
             <form>
-                <input type="text" placeholder="Username" required>
-                <input type="password" placeholder="Password" required>
-
+                <div class="floating-input">
+                    <input type="text" required>
+                    <label>Username</label>
+                </div>
+            
+                <div class="floating-input">
+                    <input type="password" required>
+                    <label>Password</label>
+                </div>
+            
                 <div class="row">
-                    <button type="submit">Login</button>
+                    <button type="submit"><a href="dashboard.html" style="text-decoration: none; color: inherit;">Login</a></button>
                     <a href="#">Forgot Password?</a>
                 </div>
             </form>
+            
 
             <p class="register">
                 Are you a new Member? <a href="#">Register here</a>
