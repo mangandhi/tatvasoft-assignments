@@ -24,6 +24,13 @@
         #item{ display: flex; gap: 10px; padding: 10px 0; margin-bottom: 8px; align-items: center;}
         #item:hover{ background-color: rgb(243, 243, 243);}
 
+        .notify-wrapper{ position:relative; display:inline-block; }
+        .notify-btn{ background:none; border:none; cursor:pointer; }
+        .notify-menu{ position:absolute; right:0; top:45px; width:240px; background:#fff; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.15); padding:12px; display:none; z-index:999; }
+        .notify-wrapper:focus-within .notify-menu{ display:block; }
+        .notify-item{ padding:8px 10px; border-radius:6px; font-size:14px; cursor:pointer; }
+        .notify-item:hover{ background:#f2f2f2; }
+
         .innerPage{ width: 100%; padding: 30px 40px;}
         h3{font: normal normal medium 30px/39px Roboto; margin-bottom: 30px;}
 
@@ -99,7 +106,22 @@
             
             <div id="nav-right">
                 <div id="nav-right-div">
-                    <img src="images/notification-icon.svg" alt="notification-icon">
+                    <!-- <img src="images/notification-icon.svg" alt="notification-icon"> -->
+                    <div class="notify-wrapper">
+                        <img src="images/notification-icon.svg" 
+                             alt="notification"
+                             class="notify-btn"
+                             tabindex="0">
+                    
+                        <div class="notify-menu">
+                            <p class="fw-bold mb-2">Notifications</p>
+                            <div class="notify-item">New order received</div>
+                            <div class="notify-item">Product added</div>
+                            <div class="notify-item">Payment successful</div>
+                            <div class="notify-item">Server warning</div>
+                        </div>
+                    </div>
+                    
                     <img src="images/profile.png" alt="profile">
                 </div>
                 <p>John Doe</p>

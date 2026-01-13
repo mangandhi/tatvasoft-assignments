@@ -16,7 +16,6 @@ document.addEventListener('DOMContentLoaded', function () {
 		}
 	}
 
-	// <= 768px
 	menuToggle.addEventListener('click', function (e) {
 		if (window.innerWidth > 768) {
 			showMobileMenu(false);
@@ -27,7 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
 		showMobileMenu(isHidden);
 	});
 
-	// Close when clicking outside 
 	document.addEventListener('click', function (e) {
 		if (window.innerWidth > 768) return;
 		if (!mobileMenu.contains(e.target) && e.target !== menuToggle) {
@@ -35,20 +33,9 @@ document.addEventListener('DOMContentLoaded', function () {
 		}
 	});
 
-	// Close or reset menu state when resizing to larger screens
 	window.addEventListener('resize', function () {
 		if (window.innerWidth > 768) {
 			showMobileMenu(false);
 		}
 	});
-
-	// Make mobile menu items mirror the sidebar clicks (optional behavior)
-	// var mobileItems = document.querySelectorAll('#mobileMenu .mobile-item');
-	// mobileItems.forEach(function (it) {
-	// 	it.addEventListener('click', function () {
-	// 		// close menu after selection
-	// 		showMobileMenu(false);
-	// 		// you can add navigation logic here if needed
-	// 	});
-	// });
 });
