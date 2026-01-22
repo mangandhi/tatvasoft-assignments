@@ -4,65 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DashBoard</title>
+    <link rel="stylesheet" href="dashboard.css">
     <link rel="stylesheet" href="css/bootstrap.min.css">
 
-    <style>
-        #navbar{ height: 80px; display: flex; align-items: center; justify-content: space-between; padding: 0 30px; }
-        #nav-left{ display: flex; gap: 20px; }
-        #cLogo{ height: 30px; width: auto;}
-        #nav-search{ display: flex; align-items: center; gap: 8px; margin-left: 20px;}
-        #nav-search img{ width: 18px; height: 18px;}
-        #nav-search input{ width: 220px; height: 32px; border: none; border-radius: 6px; padding: 0 10px;}
-        #nav-right{ display: flex; align-items: center; gap: 10px;}
-        #nav-right-div img{ padding-left: 25px;}
-        #dA{ padding-left: 5px; }
-
-        .layout{ display: flex; gap: 60px;}
-        #sidebar{ width: 270px; padding: 15px 45px;}
-        #sidebar img{ width: 24px; height: 24px;}
-        #aItem{ color: red; background-color: rgb(253, 238, 240); border-radius: 6px; display: flex;  gap: 10px; padding: 10px 0;}
-        #item{ display: flex; gap: 10px; padding: 10px 0; margin-bottom: 8px; align-items: center;}
-        #item:hover{ background-color: rgb(243, 243, 243);}
-
-        .notify-wrapper{ position:relative; display:inline-block; }
-        .notify-btn{ background:none; border:none; cursor:pointer; }
-        .notify-menu{ position:absolute; right:0; top:45px; width:240px; background:#fff; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.15); padding:12px; display:none; z-index:999; }
-        .notify-wrapper:focus-within .notify-menu{ display:block; }
-        .notify-item{ padding:8px 10px; border-radius:6px; font-size:14px; cursor:pointer; }
-        .notify-item:hover{ background:#f2f2f2; }
-
-        .innerPage{ width: 100%; padding: 30px 40px;}
-        h3{font: normal normal medium 30px/39px Roboto; margin-bottom: 30px;}
-
-        .box{ height: 12px; width: 12px; border-radius: 50%;}
-
-        #headings{ font-weight: normal;}
-        .no-bold{ font-weight: normal;}
-        .paid{ color: green; background-color: rgb(202, 247, 202); border:none; border-radius: 5px;}
-        .failed{ color: red; background-color: rgb(250, 206, 206); border:none; border-radius: 5px;}
-        .pending{ color: grey; background-color: rgb(238, 234, 234); border: none; border-radius: 5px;}
-
-        @media (max-width: 768px){
-            #navbar{ flex-wrap: wrap; height: auto; row-gap: 10px; padding: 10px 0;}
-            #nav-left{  flex-direction: column;}
-            #nav-right{ margin-left: auto; gap: 10px; }
-            #nav-right, #nav-right p, #dA{ display: none;}
-
-            .layout{ flex-direction: column; gap: 0;}
-            #sidebar{ display: none; }
-
-            #mobileMenu{ position: absolute; left: 0; right: 0; top: 64px; }
-            #mobileMenu .mobile-item{ padding: 10px 12px; border-radius: 6px; color: #333; font-weight: 500; }
-            #mobileMenu .mobile-item:hover{ background: lightgrey ; cursor: pointer; }
-            #mobileMenu .nav-right-mobile{ display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid #eee; }
-            #mobileMenu .nav-right-mobile img{ width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
-            #mobileMenu .nav-right-mobile .user-name{ font-weight: 600; color: #333; }
-            #mobileMenu .nav-right-mobile .icons{ display:flex; gap:8px; align-items:center; margin-left:auto; }
-            #mobileMenu .nav-right-mobile .icons img{ width:22px; height:22px; }
-
-            .analysis{ padding: 15px; }
-        }
-    </style>
 </head>
 <body>
     <div id="main-container">
