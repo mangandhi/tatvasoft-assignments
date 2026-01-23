@@ -141,7 +141,16 @@
                         <div class="col-xl-8 col-lg-12">
                             <div class="d-flex align-items-center justify-content-between">
                                 <p class="fw-bold mt-3">Sale</p>
-                                <pre class="mt-3">Weekly  Monthly   <span style="color: red;"><u>Yearly</u></span></pre>
+                                <pre class="mt-3" id="w_m_y">Weekly  Monthly   <span style="color: red;"><u>Yearly</u></span></pre>
+                                <!-- Dropdown for mobile -->
+                                <div class="time-filter-dropdown">
+                                    <select class="form-select form-select-sm time-select">
+                                        <option>Weekly</option>
+                                        <option>Monthly</option>
+                                        <option>Yearly</option>
+                                    </select>
+                                </div>
+
                             </div>
                             <img src="images/data-graph.png" alt="" class="w-100"> 
                         </div>
@@ -166,7 +175,10 @@
                         </div>
                     </div>
 
-                    <p class="fw-bold mt-5">Invoices</p>
+                    <div class="d-flex justify-content-between mt-5">
+                        <p class="fw-bold">Invoices</p>
+                        <p class="text-danger text-sm">View All</p>
+                    </div>
                     <div class="table-responsive">
                         <table class="table">
                             <thead>

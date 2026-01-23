@@ -221,3 +221,27 @@ h3{
         padding: 15px; 
     }
 }
+
+.time-filter-dropdown {
+    display: none;
+    width: 160px;
+}
+
+.time-filter-dropdown select:focus {
+    border-color: red;
+    box-shadow: 0 0 0 0.25rem rgba(255, 0, 0, 0.25);
+}
+
+/* Mobile view (<576px) */
+@media (max-width: 575px) {
+    pre {
+        display: none !important;
+    }
+
+    .time-select option:checked{
+        color: red;
+    }
+    .time-filter-dropdown {
+        display: block;
+    }
+}
